@@ -1,7 +1,0 @@
-{
-  "versionCode": 14,
-  "versionName": "2.3",
-  "baseVersion": "v54",
-  "apk": "https://fnoun.github.io/Suivi-des-ventes-par-client---SALFA/SuiviVenteSalfa.apk",
-  "notes": "Correction du numéro de version de la base de données."
-}
